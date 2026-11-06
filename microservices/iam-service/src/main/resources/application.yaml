@@ -3,6 +3,26 @@ spring:
     name: iam-service
   security:
     oauth2:
+      client:
+        registration:
+          github:
+            provider: github
+            client-id: REDACTED
+            client-secret: REDACTED
+            client-name: GitHub
+            redirect-uri: "{baseUrl}/login/oauth2/code/{registrationId}"
+          google:
+            provider: google
+            client-id: REDACTED
+            client-secret: REDACTED
+            client-name: Google
+            redirect-uri: "{baseUrl}/login/oauth2/code/{registrationId}"
+
+
+        provider:
+          google:
+          github:
+
       authorizationserver:
         issuer: http://localhost:9000
   datasource:
