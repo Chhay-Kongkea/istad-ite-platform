@@ -55,6 +55,11 @@ public class IamServiceApplication {
         return "index";
     }
 
+    @GetMapping("/logout")
+    public String logout(){
+        return "logout";
+    }
+
     public static void main(String[] args) {
         SpringApplication.run(IamServiceApplication.class, args);
     }

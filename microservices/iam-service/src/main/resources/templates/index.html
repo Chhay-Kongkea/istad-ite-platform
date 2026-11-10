@@ -33,8 +33,7 @@
                 <span class="text-sm tracking-[0.2em] uppercase text-neutral-500">Studio</span>
             </div>
 
-            <form action="/logout" method="post">
-                <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}">
+            <a href="/logout">
                 <button type="submit"
                         class="group flex items-center gap-2 rounded-xl border border-neutral-200 bg-white px-4 py-2 text-sm font-medium transition hover:border-neutral-300 hover:bg-neutral-50">
                     Logout
@@ -42,7 +41,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" d="M15 12H3m12 0-4-4m4 4-4 4M21 4v16"/>
                     </svg>
                 </button>
-            </form>
+            </a>
         </div>
     </header>
 
