@@ -42,7 +42,7 @@ spring:
     change-log: classpath:/db/changelog/db.changelog-master.yaml
 
 server:
-  port: 9000
+  port: 39000
 
 logging:
   level:

@@ -5,45 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6dfecb06-e474-4107-828e-e9d6e9239e8d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/microservices/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/gradlew" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/gradlew.bat" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/build.gradle" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/settings.gradle" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/IamServiceApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/config/CustomUserDetails.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/config/PasswordConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/config/SecurityConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/config/TokenConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/config/UserDetailsServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/domain/Permission.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/domain/Role.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/domain/User.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/feature/permission/PermissionJpaRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/feature/role/RoleJpaRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/feature/user/UserJpaRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/init/InitCore.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/init/InitRegisteredClient.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/resources/application.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/resources/db/changelog/db.changelog-master.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/resources/db/changelog/ddl/001-create-authorization-table.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/resources/db/changelog/ddl/002-create-authorization-consent-table.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/resources/db/changelog/ddl/003-create-client-table.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/resources/db/changelog/ddl/004-create-core-table.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/resources/db/changelog/ddl/005-update-user-table.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/resources/templates/login.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/iam-service/src/test/java/kh/edu/istad/iam/IamServiceApplicationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.name" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/doNotAskNotifications.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservices/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/gateway-server/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/gateway-server/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/iam-service/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/resources/application.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -64,6 +30,9 @@
   <component name="ExternalProjectsManager">
     <system id="GRADLE">
       <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
         <projects_view>
           <tree_state>
             <expand>
@@ -75,6 +44,12 @@
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="istad-ite-platform" type="f1a62948:ProjectNode" />
                 <item name="microservices" type="2d1252cf:ModuleNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="istad-ite-platform" type="f1a62948:ProjectNode" />
+                <item name="microservices" type="2d1252cf:ModuleNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
               </path>
             </expand>
             <select />
@@ -110,61 +85,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.6867503129204542" />
-      <entry key="MS500" value="2.7815004828560004" />
-      <entry key="S2" value="5.466707473777385" />
-      <entry key="S5" value="7.3689886031989635" />
-      <entry key="S10" value="14.221841456887418" />
-      <entry key="S30" value="51.24775048204898" />
-      <entry key="S60" value="79.24096526370111" />
-      <entry key="M2" value="99.90160130842204" />
-      <entry key="M5" value="115.29380792184118" />
-      <entry key="M10" value="121.64746138953181" />
-      <entry key="M15" value="125.1826033625717" />
-      <entry key="M30" value="136.95015566661016" />
-      <entry key="H1" value="173.8661301461933" />
-      <entry key="H2" value="261.5625771857713" />
-      <entry key="H4" value="443.4231152701198" />
-      <entry key="D1" value="1655.034087352164" />
-      <entry key="W1" value="2557.063316631396" />
+      <entry key="MS100" value="1.6640485442031672" />
+      <entry key="MS500" value="4.838978811162197" />
+      <entry key="S2" value="8.4648807294814" />
+      <entry key="S5" value="10.820485201350174" />
+      <entry key="S10" value="13.37296110524435" />
+      <entry key="S30" value="17.159413286998014" />
+      <entry key="S60" value="19.030386793586295" />
+      <entry key="M2" value="20.59339440863561" />
+      <entry key="M5" value="27.663152772522427" />
+      <entry key="M10" value="52.5788867766444" />
+      <entry key="M15" value="75.37008499578864" />
+      <entry key="M30" value="119.8697387986433" />
+      <entry key="H1" value="178.03507005632483" />
+      <entry key="H2" value="277.0219201670619" />
+      <entry key="H4" value="464.7235275981275" />
+      <entry key="D1" value="1688.281635096739" />
+      <entry key="W1" value="2604.929708707989" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="2.638632016450244E-142" />
-      <entry key="S10" value="2.2980681944124407E-71" />
-      <entry key="S30" value="5.357914845372844E-24" />
-      <entry key="S60" value="3.938156335623241E-12" />
-      <entry key="M2" value="3.42047957267931E-6" />
-      <entry key="M5" value="0.012770607437317895" />
-      <entry key="M10" value="0.2407734002647799" />
-      <entry key="M15" value="0.8353117728774281" />
-      <entry key="M30" value="4.801377657635171" />
-      <entry key="H1" value="19.618785360005997" />
-      <entry key="H2" value="65.84982857128965" />
-      <entry key="H4" value="175.05884127777605" />
-      <entry key="D1" value="691.4357063798224" />
-      <entry key="W1" value="999.9134833857252" />
+      <entry key="MS500" value="4.809743541113497E-84" />
+      <entry key="S2" value="1.4809161865457879E-21" />
+      <entry key="S5" value="4.658136298885834E-9" />
+      <entry key="S10" value="6.825054064903683E-5" />
+      <entry key="S30" value="0.04086661803688029" />
+      <entry key="S60" value="0.20215493572228269" />
+      <entry key="M2" value="0.44961643285318514" />
+      <entry key="M5" value="0.7268425421176435" />
+      <entry key="M10" value="0.9002606060262323" />
+      <entry key="M15" value="1.1839933322532166" />
+      <entry key="M30" value="3.753109508002823" />
+      <entry key="H1" value="15.96903601194574" />
+      <entry key="H2" value="58.556814460327" />
+      <entry key="H4" value="164.67690641783844" />
+      <entry key="D1" value="684.7351820990656" />
+      <entry key="W1" value="999.3150469282198" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.6119594712610101" />
-      <entry key="MS500" value="2.7545802059382676" />
-      <entry key="S2" value="5.453794920578167" />
-      <entry key="S5" value="7.362327161494896" />
-      <entry key="S10" value="14.216092390386756" />
-      <entry key="S30" value="51.24066658289359" />
-      <entry key="S60" value="79.23527872978026" />
-      <entry key="M2" value="99.89794128521135" />
-      <entry key="M5" value="115.30461545584247" />
-      <entry key="M10" value="121.88526785675576" />
-      <entry key="M15" value="126.0133684642169" />
-      <entry key="M30" value="141.7433723152241" />
-      <entry key="H1" value="193.47217556362602" />
-      <entry key="H2" value="327.3928035792404" />
-      <entry key="H4" value="618.4560118982754" />
-      <entry key="D1" value="2346.452605764825" />
-      <entry key="W1" value="3556.9732490555516" />
+      <entry key="MS100" value="1.618782326246517" />
+      <entry key="MS500" value="4.807967554244553" />
+      <entry key="S2" value="8.450606405254291" />
+      <entry key="S5" value="10.813150017055479" />
+      <entry key="S10" value="13.368392309452691" />
+      <entry key="S30" value="17.18180713497909" />
+      <entry key="S60" value="19.185434640247006" />
+      <entry key="M2" value="20.987963359402297" />
+      <entry key="M5" value="28.353099269217378" />
+      <entry key="M10" value="53.45667323545452" />
+      <entry key="M15" value="76.5370644983073" />
+      <entry key="M30" value="123.609882172109" />
+      <entry key="H1" value="193.99014596983932" />
+      <entry key="H2" value="335.5594542000602" />
+      <entry key="H4" value="629.3750957108056" />
+      <entry key="D1" value="2372.9996395730814" />
+      <entry key="W1" value="3604.241184458437" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -178,6 +153,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Docker.postgres/docker-compose.yaml.ite-postgres: Compose Deployment.executor": "Run",
     "Docker.vault/docker-compose.yaml.vault: Compose Deployment.executor": "Run",
     "Gradle.Build gateway-server.executor": "Run",
@@ -198,12 +174,12 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Spring Boot.BusinessApplicationService.executor": "Run",
     "Spring Boot.CustomerApplicationService.executor": "Run",
     "Spring Boot.GatewayServerApplication.executor": "Run",
+    "Spring Boot.IamServiceApplication.executor": "Run",
     "Spring Boot.OrderApplicationService.executor": "Run",
-    "git-widget-placeholder": "Merging main",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Users/chanchhaya/IdeaProjects/istad-ite-platform/microservices/gateway-server",
     "node.js.detected.package.eslint": "true",
@@ -251,6 +227,7 @@
               <entry key="BusinessApplicationService" value="STOPPED" />
               <entry key="CustomerApplicationService" value="STOPPED" />
               <entry key="GatewayServerApplication" value="STOPPED" />
+              <entry key="IamServiceApplication" value="FAILED" />
               <entry key="OrderApplicationService" value="STOPPED" />
             </map>
           </value>
@@ -419,16 +396,16 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="GatewayServerApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+    <configuration name="GatewayServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="microservices.gateway-server.main" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.gateway.GatewayServerApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="GatewayServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="gateway-server.main" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.gateway.GatewayServerApplication" />
+    <configuration name="IamServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="microservices.iam-service.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.iam.IamServiceApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -452,8 +429,8 @@
       <item itemvalue="Gradle.OrderR2dbcRepositoryTest.findAll (1)" />
       <item itemvalue="Gradle.BusinessTest" />
       <item itemvalue="Gradle.BusinessTest.testFindBusiness" />
+      <item itemvalue="Spring Boot.IamServiceApplication" />
       <item itemvalue="Spring Boot.GatewayServerApplication" />
-      <item itemvalue="Spring Boot.GatewayServerApplication (1)" />
       <item itemvalue="Spring Boot.CustomerApplicationService" />
       <item itemvalue="Spring Boot.BusinessApplicationService" />
       <item itemvalue="Spring Boot.OrderApplicationService" />
