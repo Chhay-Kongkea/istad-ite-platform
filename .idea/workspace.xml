@@ -4,7 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6dfecb06-e474-4107-828e-e9d6e9239e8d" name="Changes" comment="" />
+    <list default="true" id="6dfecb06-e474-4107-828e-e9d6e9239e8d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/microservices/gateway-server/src/main/java/kh/edu/istad/platform/gateway/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/gateway-server/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/gateway-server/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/gateway-server/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/gateway-server/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/init/InitRegisteredClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/iam-service/src/main/java/kh/edu/istad/iam/init/InitRegisteredClient.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -71,6 +78,9 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-oauth2-core/7.1.1/3e6b5421636e3230a3895995e4d21fa534449cf5/spring-security-oauth2-core-7.1.1-sources.jar!/org/springframework/security/oauth2/core/AuthorizationGrantType.java" root0="SKIP_INSPECTION" />
+  </component>
   <component name="HttpClientEndpointsTabState">
     <option name="cachedRequestData" value="&lt;CachedHttpClientTabRequests&gt;&#10;  &lt;entry key=&quot;bb76ba1c54d0c03d9964e423648d01182fb1f69e&quot; value=&quot;###&amp;#10;POST http://localhost:8080/api/orders&amp;#10;Content-Type: application/json&amp;#10;&amp;#10;{&amp;#10;  &amp;quot;customerId&amp;quot;: &amp;quot;&amp;quot;,&amp;#10;  &amp;quot;businessId&amp;quot;: &amp;quot;&amp;quot;,&amp;#10;  &amp;quot;orderAddress&amp;quot;: {},&amp;#10;  &amp;quot;items&amp;quot;: [],&amp;#10;  &amp;quot;price&amp;quot;: {}&amp;#10;}&quot; /&gt;&#10;&lt;/CachedHttpClientTabRequests&gt;" />
   </component>
@@ -79,61 +89,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.7900413835946558" />
-      <entry key="MS500" value="2.0737664395843485" />
-      <entry key="S2" value="5.6542232499471865" />
-      <entry key="S5" value="10.66730129119773" />
-      <entry key="S10" value="14.928874735442228" />
-      <entry key="S30" value="20.61641502099558" />
-      <entry key="S60" value="23.16713036419141" />
-      <entry key="M2" value="25.125235294963176" />
-      <entry key="M5" value="32.41617506858901" />
-      <entry key="M10" value="57.35171133559557" />
-      <entry key="M15" value="80.15541031322446" />
-      <entry key="M30" value="124.70066364412206" />
-      <entry key="H1" value="182.91018896511358" />
-      <entry key="H2" value="281.9251590256945" />
-      <entry key="H4" value="469.6426104183237" />
-      <entry key="D1" value="1693.2328008780585" />
-      <entry key="W1" value="2609.9189492855944" />
+      <entry key="MS100" value="2.0298491306899145" />
+      <entry key="MS500" value="4.329348619968331" />
+      <entry key="S2" value="11.351626679785127" />
+      <entry key="S5" value="21.057468519677553" />
+      <entry key="S10" value="33.74085023473029" />
+      <entry key="S30" value="60.21939378389542" />
+      <entry key="S60" value="73.47252770132798" />
+      <entry key="M2" value="81.94836697607347" />
+      <entry key="M5" value="88.14482437788091" />
+      <entry key="M10" value="91.7478211465396" />
+      <entry key="M15" value="95.45436921847391" />
+      <entry key="M30" value="117.96710757829396" />
+      <entry key="H1" value="182.97436630629673" />
+      <entry key="H2" value="304.82008489943297" />
+      <entry key="H4" value="514.4688240107836" />
+      <entry key="D1" value="1795.5519882810693" />
+      <entry key="W1" value="2781.2813371333546" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="3.2666596741368235E-86" />
-      <entry key="S2" value="4.251341310461883E-22" />
-      <entry key="S5" value="2.827550623541148E-9" />
-      <entry key="S10" value="5.31747178980871E-5" />
-      <entry key="S30" value="0.03760408839137551" />
-      <entry key="S60" value="0.19391773614441632" />
-      <entry key="M2" value="0.44036091683329337" />
-      <entry key="M5" value="0.7208202441800957" />
-      <entry key="M10" value="0.8965232665270014" />
-      <entry key="M15" value="1.1807142429719772" />
-      <entry key="M30" value="3.7479087549232317" />
-      <entry key="H1" value="15.957967882395817" />
-      <entry key="H2" value="58.53651809588591" />
-      <entry key="H4" value="164.6483646314482" />
-      <entry key="D1" value="684.7154009639462" />
-      <entry key="W1" value="999.310922741395" />
+      <entry key="MS100" value="4.339459010532251E-118" />
+      <entry key="MS500" value="3.374716423542131E-24" />
+      <entry key="S2" value="1.6310436181178445E-6" />
+      <entry key="S5" value="0.00687490436574464" />
+      <entry key="S10" value="0.11582847519274234" />
+      <entry key="S30" value="0.7716359097284391" />
+      <entry key="S60" value="1.24194134322368" />
+      <entry key="M2" value="1.6050251477953201" />
+      <entry key="M5" value="2.854962938120696" />
+      <entry key="M10" value="5.8248354867013665" />
+      <entry key="M15" value="8.967568206009897" />
+      <entry key="M30" value="17.91707868443222" />
+      <entry key="H1" value="33.027899867083" />
+      <entry key="H2" value="69.1538763275668" />
+      <entry key="H4" value="164.63694898867453" />
+      <entry key="D1" value="700.1500276364596" />
+      <entry key="W1" value="1042.8231540424772" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.6211333160078814" />
-      <entry key="MS500" value="2.0300249098006025" />
-      <entry key="S2" value="5.6370095841315635" />
-      <entry key="S5" value="10.657038792517682" />
-      <entry key="S10" value="14.92228036924679" />
-      <entry key="S30" value="20.635976315891597" />
-      <entry key="S60" value="23.315333646833338" />
-      <entry key="M2" value="25.51141734803742" />
-      <entry key="M5" value="33.100298874389274" />
-      <entry key="M10" value="58.225800659101154" />
-      <entry key="M15" value="81.31912243964015" />
-      <entry key="M30" value="128.43560652331507" />
-      <entry key="H1" value="198.85419756922298" />
-      <entry key="H2" value="340.4423989489184" />
-      <entry key="H4" value="634.2656389221049" />
-      <entry key="D1" value="2377.9310243464874" />
-      <entry key="W1" value="3609.226300811236" />
+      <entry key="MS100" value="1.9718999008977987" />
+      <entry key="MS500" value="4.3034176179497114" />
+      <entry key="S2" value="11.322799396971021" />
+      <entry key="S5" value="21.03034208601139" />
+      <entry key="S10" value="33.81790618822913" />
+      <entry key="S30" value="60.95160457584074" />
+      <entry key="S60" value="74.68599158639994" />
+      <entry key="M2" value="83.53565651425615" />
+      <entry key="M5" value="90.98541362419684" />
+      <entry key="M10" value="97.55519298191646" />
+      <entry key="M15" value="104.4021049574285" />
+      <entry key="M30" value="135.86143226497757" />
+      <entry key="H1" value="215.97990752947396" />
+      <entry key="H2" value="373.9512365089453" />
+      <entry key="H4" value="679.0799453285184" />
+      <entry key="D1" value="2495.6843225925268" />
+      <entry key="W1" value="3824.1007449804797" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -145,51 +155,51 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;Docker.postgres/docker-compose.yaml.ite-postgres: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.vault/docker-compose.yaml.vault: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Build gateway-server.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Build istad-ite-platform.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Build istad-ite-project.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.BusinessTest.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.BusinessTest.testFindBusiness.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.OrderR2dbcRepositoryTest.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.OrderR2dbcRepositoryTest.findAll (1).executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.OrderR2dbcRepositoryTest.findAll.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.istad-ite-project [:microservices:business-service:kh.edu.istad.platform.business.BusinessApplicationService.main()].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.istad-ite-project [:microservices:customer-service:customer-service-domain:customer-domain-core:kh.edu.istad.platform.customer.domain.entity.Customer.main()].executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
-    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
-    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Spring Boot.BusinessApplicationService.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.CustomerApplicationService.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.GatewayServerApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.IamServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.OrderApplicationService.executor&quot;: &quot;Run&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/chanchhaya/IdeaProjects/istad-ite-platform/microservices/gateway-server&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
-    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Docker.postgres/docker-compose.yaml.ite-postgres: Compose Deployment.executor": "Run",
+    "Docker.vault/docker-compose.yaml.vault: Compose Deployment.executor": "Run",
+    "Gradle.Build gateway-server.executor": "Run",
+    "Gradle.Build istad-ite-platform.executor": "Run",
+    "Gradle.Build istad-ite-project.executor": "Run",
+    "Gradle.BusinessTest.executor": "Run",
+    "Gradle.BusinessTest.testFindBusiness.executor": "Run",
+    "Gradle.OrderR2dbcRepositoryTest.executor": "Run",
+    "Gradle.OrderR2dbcRepositoryTest.findAll (1).executor": "Run",
+    "Gradle.OrderR2dbcRepositoryTest.findAll.executor": "Run",
+    "Gradle.istad-ite-project [:microservices:business-service:kh.edu.istad.platform.business.BusinessApplicationService.main()].executor": "Run",
+    "Gradle.istad-ite-project [:microservices:customer-service:customer-service-domain:customer-domain-core:kh.edu.istad.platform.customer.domain.entity.Customer.main()].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.BusinessApplicationService.executor": "Run",
+    "Spring Boot.CustomerApplicationService.executor": "Run",
+    "Spring Boot.GatewayServerApplication.executor": "Run",
+    "Spring Boot.IamServiceApplication.executor": "Run",
+    "Spring Boot.OrderApplicationService.executor": "Run",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/chanchhaya/IdeaProjects/istad-ite-platform/microservices/gateway-server",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.ColorSchemeFont"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/microservices/gateway-server" />
@@ -212,6 +222,20 @@
         <option value="QuarkusRunConfigurationType" />
         <option value="SpringBootApplicationConfigurationType" />
       </set>
+    </option>
+    <option name="configurationStatuses">
+      <map>
+        <entry key="SpringBootApplicationConfigurationType">
+          <value>
+            <map>
+              <entry key="BusinessApplicationService" value="STOPPED" />
+              <entry key="GatewayServerApplication" value="FAILED" />
+              <entry key="IamServiceApplication" value="FAILED" />
+              <entry key="OrderApplicationService" value="FAILED" />
+            </map>
+          </value>
+        </entry>
+      </map>
     </option>
   </component>
   <component name="RunManager" selected="Spring Boot.GatewayServerApplication">
@@ -350,17 +374,6 @@
       <GradleCoverageDisabled>false</GradleCoverageDisabled>
       <method v="2" />
     </configuration>
-    <configuration default="true" type="JetRunConfigurationType">
-      <module name="istad-ite-platform" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
-      <module name="istad-ite-platform" />
-      <option name="filePath" />
-      <method v="2" />
-    </configuration>
     <configuration name="BusinessApplicationService" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="microservices.business-service.main" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.business.BusinessApplicationService" />
@@ -427,7 +440,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-23c6adef6c5e-intellij.indexing.shared.core-IU-263.7031.23" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.200" />
       </set>
     </attachedChunks>
   </component>
