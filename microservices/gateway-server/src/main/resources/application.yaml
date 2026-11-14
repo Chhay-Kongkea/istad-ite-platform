@@ -15,8 +15,10 @@ spring:
     gateway:
       server:
         webflux:
+          trusted-proxies: ".*"
           default-filters:
             - SaveSession
+            - TokenRelay=
           discovery:
             locator:
               enabled: true
@@ -35,10 +37,10 @@ spring:
                 - Path=/jph/**
               filters:
                 - RewritePath=/jph/?(?<segment>.*), /$\{segment}
-            - id: nextjs
-              uri: http://localhost:3000
-              predicates:
-                - Path=/**
+#            - id: nextjs
+#              uri: http://localhost:3000
+#              predicates:
+#                - Path=/**
   security:
     oauth2:
       resourceserver:
@@ -59,7 +61,6 @@ spring:
               - openid
               - profile
 
-
 management:
   endpoints:
     web:
@@ -68,3 +69,22 @@ management:
   endpoint:
     gateway:
       access: read_only
+
+scalar:
+  sources:
+    - title: Order Service
+      url: /order-service/v3/api-docs
+    - title: Business Service
+      url: /business-service/v3/api-docs
+  enabled: true
+
+#springdoc:
+#  swagger-ui:
+#    urls:
+#      - name: Order Service
+#        url: /order-service/v3/api-docs
+#      - name: Business Service
+#        url: /business-service/v3/api-docs
+#    enabled: true
+#  api-docs:
+#    enabled: true
