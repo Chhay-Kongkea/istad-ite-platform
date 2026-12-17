@@ -4,18 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6dfecb06-e474-4107-828e-e9d6e9239e8d" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build-logic/src/main/groovy/spring-boot-common-conventions.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build-logic/src/main/groovy/spring-boot-common-conventions.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build-logic/src/main/groovy/spring-cloud-common-conventions.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build-logic/src/main/groovy/spring-cloud-common-conventions.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservices/order-service/order-service-main/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/order-service/order-service-main/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservices/order-service/order-service-main/src/main/java/kh/edu/istad/platform/order/WebFluxController.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/order-service/order-service-main/src/main/java/kh/edu/istad/platform/order/WebFluxController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservices/order-service/order-service-main/src/main/java/kh/edu/istad/platform/order/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/order-service/order-service-main/src/main/java/kh/edu/istad/platform/order/config/SecurityConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservices/order-service/order-service-main/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/order-service/order-service-main/src/main/resources/application.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservices/order-service/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/order-service/settings.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle" afterDir="false" />
-    </list>
+    <list default="true" id="6dfecb06-e474-4107-828e-e9d6e9239e8d" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -486,6 +475,7 @@
       <updated>1790849534679</updated>
       <workItem from="1797491905689" duration="8216000" />
       <workItem from="1797500217858" duration="4356000" />
+      <workItem from="1797522895002" duration="317000" />
     </task>
     <servers />
   </component>

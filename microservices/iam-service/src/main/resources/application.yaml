@@ -7,14 +7,14 @@ spring:
         registration:
           github:
             provider: github
-            client-id: REDACTED
-            client-secret: REDACTED
+            client-id: ${GITHUB-CLIENT-ID}
+            client-secret: ${GITHUB-CLIENT-SECRET}
             client-name: GitHub
             redirect-uri: "{baseUrl}/login/oauth2/code/{registrationId}"
           google:
             provider: google
-            client-id: REDACTED
-            client-secret: REDACTED
+            client-id: ${GOOGLE-CLIENT-ID}
+            client-secret: ${GOOGLE-CLIENT-SECRET}
             client-name: Google
             redirect-uri: "{baseUrl}/login/oauth2/code/{registrationId}"
 
