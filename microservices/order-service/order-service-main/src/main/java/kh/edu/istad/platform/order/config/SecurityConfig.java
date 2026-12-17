@@ -14,20 +14,42 @@ public class SecurityConfig {
 
     @Bean
     public SecurityWebFilterChain serviceFilterChain(ServerHttpSecurity http) {
+
         return http
                 .authorizeExchange(exchange -> exchange
-                        .pathMatchers("/actuator/health/**").permitAll()
+
+                        // Swagger UI
+                        .pathMatchers(
+                                "/swagger-ui.html",
+                                "/swagger-ui/**",
+                                "/v3/api-docs/**"
+                        ).permitAll()
+
+                        // Public endpoints
+                        .pathMatchers(
+                                "/actuator/health/**",
+                                "/api/test/messages",
+                                "/api/test/messages/**"
+                        ).permitAll()
+
+                        // All remaining endpoints require authentication
                         .anyExchange().authenticated()
                 )
+
                 .httpBasic(ServerHttpSecurity.HttpBasicSpec::disable)
                 .formLogin(ServerHttpSecurity.FormLoginSpec::disable)
                 .csrf(ServerHttpSecurity.CsrfSpec::disable)
-                // Make security context stateless (do not store in HTTP session)
-                .securityContextRepository(NoOpServerSecurityContextRepository.getInstance())
+
+                // Stateless security
+                .securityContextRepository(
+                        NoOpServerSecurityContextRepository.getInstance()
+                )
+
+                // OAuth2 JWT Resource Server
                 .oauth2ResourceServer(oauth2 -> oauth2
                         .jwt(Customizer.withDefaults())
                 )
+
                 .build();
     }
-
 }

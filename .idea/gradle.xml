@@ -61,7 +61,9 @@
                   <project path="$PROJECT_DIR$/microservices/order-service/order-service-domain/order-application-service" />
                   <project path="$PROJECT_DIR$/microservices/order-service/order-service-domain/order-domain-core" />
                   <project path="$PROJECT_DIR$/microservices/order-service/order-service-main" />
+                  <project path="$PROJECT_DIR$/microservices/order-service/order-service-messaging" />
                   <project path="$PROJECT_DIR$/microservices/order-service/order-service-persistence" />
+                  <project path="$PROJECT_DIR$/microservices/order-service/order-service-restapi" />
                 </projects>
               </build>
             </builds>
@@ -96,7 +98,18 @@
             <option value="$PROJECT_DIR$/microservices/order-service/order-service-domain/order-application-service" />
             <option value="$PROJECT_DIR$/microservices/order-service/order-service-domain/order-domain-core" />
             <option value="$PROJECT_DIR$/microservices/order-service/order-service-main" />
+            <option value="$PROJECT_DIR$/microservices/order-service/order-service-messaging" />
             <option value="$PROJECT_DIR$/microservices/order-service/order-service-persistence" />
+            <option value="$PROJECT_DIR$/microservices/order-service/order-service-restapi" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/microservices/notification-service" />
+        <option name="gradleJvm" value="#JAVA_HOME" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/microservices/notification-service" />
           </set>
         </option>
       </GradleProjectSettings>

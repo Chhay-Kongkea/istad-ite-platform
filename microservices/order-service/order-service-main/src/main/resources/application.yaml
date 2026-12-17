@@ -2,6 +2,8 @@ server:
   port: 9092
   forward-headers-strategy: framework
 spring:
+  kafka:
+    bootstrap-servers: localhost:29092,localhost:29094,localhost:29096
   security:
     oauth2:
       resourceserver:
